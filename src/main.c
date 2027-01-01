@@ -94,7 +94,7 @@ void printASCII()
     setColor(7);
 
     setColor(14);
-    printf("made by hax\ngithub: https://github.com/6hax\n\n");
+    printf("made by hax\ngithub: https://github.com/vzew\n\n");
     setColor(7);
 }
 
